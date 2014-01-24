@@ -1,6 +1,6 @@
 Name:           clutter-gst2
 Version:        2.0.4
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        GStreamer integration for Clutter
 
 License:        LGPLv2+
@@ -64,6 +64,12 @@ rm -rf $RPM_BUILD_ROOT%{_datadir}/gtk-doc/
 #doc #{_datadir}/gtk-doc/
 
 %changelog
+* Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 2.0.4-3
+- Mass rebuild 2014-01-24
+
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 2.0.4-2
+- Mass rebuild 2013-12-27
+
 * Sat May 25 2013 Kalev Lember <kalevlember@gmail.com> - 2.0.4-1
 - Update to 2.0.4
 
